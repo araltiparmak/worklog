@@ -15,7 +15,7 @@ python3 ~/.claude/skills/worklog/worklog.py setup
 
 Run both in a terminal, not inside Claude Code: setup asks a few questions. Then type `/worklog` in Claude Code, or `/worklog week`, or `/worklog last-month`.
 
-It needs macOS or Linux, Python 3.9 or newer, and git, and installs no packages. With `gh` it also finds your pull requests, and with a Jira API token your tickets. Without them the page still shows your sessions, cost and habits. Jira tickets show their names only when they have the label `non-personal-data`; the others show their key.
+It needs macOS or Linux, Python 3.9 or newer, and git, and installs no packages. With `gh` it also finds your pull requests, and with a Jira API token your tickets. Without them the page still shows your sessions, cost and habits. Setup asks which Jira tickets Claude may read: only those with a label you choose, or all of them.
 
 ## What it tells you about your habits
 
